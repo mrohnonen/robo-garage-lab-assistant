@@ -70,6 +70,9 @@ nav a[aria-current="page"], nav a:hover { border-bottom: 3px solid var(--orange)
 /* Answer */
 .card { background: #ffffff; border: 1px solid var(--line); border-radius: 2px; }
 .result { margin: 26px 0 30px; padding: 24px 26px; border-top: 6px solid var(--pastel-orange); }
+.result > * { animation: appear .3s ease-out; }
+@keyframes appear { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+.searching { color: var(--muted); font-style: italic; margin: 0; }
 .status { display: inline-block; font-size: 13.5px; font-weight: 600; padding: 4px 12px; border-radius: 2px; margin-bottom: 14px; }
 .status-answered.evidence-strong { background: var(--pastel-mint); }
 .status-answered.evidence-partial { background: var(--pastel-yellow); }
