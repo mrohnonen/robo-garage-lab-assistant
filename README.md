@@ -85,6 +85,12 @@ curl -X POST http://127.0.0.1:5000/api/ask \
 
 The response has the status, the answer text, the evidence level, the safety notice and the sources with their versions and match scores.
 
+## Put it online
+
+The repository is ready for [Render](https://render.com)'s free web service. On render.com, sign in with GitHub, choose **New → Blueprint** and pick this repository: `render.yaml` installs the requirements and starts the app with the production server Gunicorn (`gunicorn app:app`). A free service sleeps after 15 minutes without visitors, so the first page load after a pause is slow while it wakes up.
+
+Set `OPENAI_API_KEY` in the service's environment settings only if you accept that every visitor's question uses your key; never commit a key to the repository.
+
 ## Evaluation
 
 `eval/questions.csv` has 36 test questions: 30 that the documents answer, each with the section that should answer it, and 6 that they don't cover. `python evaluate.py --scan` gives:
@@ -161,5 +167,6 @@ tests/                  pytest tests
 eval/questions.csv      evaluation questions
 evaluate.py             evaluation and threshold scan
 tools/                  screenshot script
+render.yaml             settings for the free online demo on Render
 screenshots/            screenshots for this README
 ```

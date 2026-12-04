@@ -3,4 +3,5 @@ scikit-learn>=1.4
 numpy>=1.26
 nltk>=3.8         # word stemming for the search
 openai>=1.40      # only needed for answers written by a language model
+gunicorn>=22      # production web server for the online demo (Linux)
 pytest>=8         # for the tests
