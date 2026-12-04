@@ -1,0 +1,6 @@
+flask>=3.0
+scikit-learn>=1.4
+numpy>=1.26
+nltk>=3.8         # word stemming for the search
+openai>=1.40      # only needed for answers written by a language model
+pytest>=8         # for the tests

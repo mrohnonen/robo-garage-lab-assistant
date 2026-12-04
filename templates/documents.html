@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Lab documents · Robo Garage Lab Assistant{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Lab documents</h1>
+  <p>
+    The assistant knows only these documents. If something is missing here, it answers
+    "not found" instead of guessing, and the lab staff can add a section.
+  </p>
+</section>
+
+<div class="doc-list">
+  {% for doc in documents %}
+  <article class="doc">
+    <h2>{{ doc.title }}</h2>
+    <p class="source-meta">Owner: {{ doc.owner }} · version {{ doc.version }} · updated {{ doc.updated }}</p>
+    {% if doc.note %}<p class="doc-note">{{ doc.note }}</p>{% endif %}
+    {% for section in doc.sections %}
+    <details>
+      <summary>{{ section.heading }}</summary>
+      <p class="section-text">{{ section.text }}</p>
+    </details>
+    {% endfor %}
+  </article>
+  {% endfor %}
+</div>
+{% endblock %}

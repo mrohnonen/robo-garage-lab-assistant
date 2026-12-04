@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Robo Garage Lab Assistant{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="{{ url_for('index') }}"><span class="logo" aria-hidden="true">RG</span>Robo Garage Lab Assistant</a>
+      <nav>
+        <a href="{{ url_for('index') }}" {% if request.endpoint == 'index' %}aria-current="page"{% endif %}>Ask</a>
+        <a href="{{ url_for('documents_page') }}" {% if request.endpoint == 'documents_page' %}aria-current="page"{% endif %}>Lab documents</a>
+      </nav>
+    </div>
+  </header>
+  <div class="demo-banner">
+    Demo for a job application. The lab documents are examples written for this app, not official Metropolia or safety instructions.
+  </div>
+  <main class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="wrap footer">
+    {% if mode == 'llm' %}
+      Mode: language model ({{ model }}) answering from the document search.
+    {% else %}
+      Mode: offline document search. Set OPENAI_API_KEY to get written answers from a language model.
+    {% endif %}
+  </footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

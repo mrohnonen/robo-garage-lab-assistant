@@ -1,0 +1,37 @@
+question,expected_section
+Can I book the lab for tomorrow and do I need training first?,lab-rules#access-and-booking
+Is it ok to work in the lab by myself in the evening?,lab-rules#working-alone
+What shoes and glasses do I need to wear?,lab-rules#personal-protective-equipment
+Someone got hurt in the lab. What should I do?,lab-rules#emergency-stop-and-accidents
+What do I need to do before I leave the lab?,lab-rules#leaving-the-lab
+What should I check before using the industrial robot?,industrial-robot-cell#before-you-start
+What is the maximum speed in T1 mode?,industrial-robot-cell#operating-modes
+How do I go inside the robot cell to fix the gripper?,industrial-robot-cell#entering-the-cell
+I wrote a new robot program. How should I run it the first time?,industrial-robot-cell#testing-a-new-program
+The light curtain seems broken. What now?,industrial-robot-cell#safety-devices
+How do I switch off the industrial robot at the end of the day?,industrial-robot-cell#shutting-down
+Is the cobot safe to work next to without a fence?,cobot-station#what-makes-it-collaborative
+We want to use the cobot with a new gripper. What is needed first?,cobot-station#before-a-new-application
+Can students change the cobot force limit?,cobot-station#speed-and-force-settings
+How do I teach the cobot positions by moving the arm by hand?,cobot-station#hand-guiding
+The cobot stopped suddenly during my test. What should I do?,cobot-station#if-the-robot-stops-unexpectedly
+How do I calibrate the camera?,vision-station#camera-calibration
+My images are too dark and reflections ruin the detection.,vision-station#lighting
+Where should I store the images I collected for training?,vision-station#collecting-image-datasets
+Can I take pictures of my teammates for the dataset?,vision-station#people-in-images
+Is the line laser of the scanner dangerous for the eyes?,vision-station#laser-safety
+How do I start ROS 2 on the mobile robot?,mobile-robots#starting-a-robot
+How fast may the mobile robot drive in the hall?,mobile-robots#test-area-and-speed
+Where can I charge the lithium batteries?,mobile-robots#batteries
+Should I try navigation code in simulation before the real robot?,mobile-robots#simulation-first
+What current limit should I use on the power supply for a new circuit?,electronics-bench#power-supplies
+Do I need a wrist strap when handling a Raspberry Pi?,electronics-bench#static-electricity
+Can I connect a 5 V sensor to the ESP32 pins?,electronics-bench#microcontroller-boards
+Is fume extraction needed for soldering?,electronics-bench#soldering
+Can I take the oscilloscope home?,electronics-bench#shared-equipment
+What is on the cafeteria menu today?,none
+When is the deadline for registering my thesis topic?,none
+How do I apply for an exchange semester in Germany?,none
+Who won the football match yesterday?,none
+How do I reset my Metropolia email password?,none
+What is the capital of Australia?,none

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Ask the lab. Get the source.</h1>
+  <p>
+    Questions about Robo Garage equipment and safety, answered from the lab's own documents.
+    Every answer shows the sections it comes from, so you can check it before you act.
+  </p>
+</section>
+
+<form id="ask-form" class="ask">
+  <label for="question" class="visually-hidden">Your question</label>
+  <textarea id="question" name="question" rows="2" maxlength="500" required
+            placeholder="For example: How do I calibrate the camera?"></textarea>
+  <button type="submit" id="ask-button">Ask</button>
+</form>
+
+<div class="examples">
+  <span>Try:</span>
+  {% for question in examples %}
+    <button type="button" class="chip" data-question="{{ question }}">{{ question }}</button>
+  {% endfor %}
+</div>
+
+<section id="result" class="result" aria-live="polite" hidden></section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+{% endblock %}
