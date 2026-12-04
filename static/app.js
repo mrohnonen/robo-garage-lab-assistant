@@ -83,6 +83,10 @@ function render(data) {
 async function ask(question) {
   button.disabled = true;
   button.textContent = "Searching…";
+  // Clear the old answer first, so every click visibly starts a new search,
+  // even when the question (and so the answer) is the same as before.
+  result.replaceChildren(el("p", "searching", `Searching the lab documents for: “${question}”`));
+  result.hidden = false;
   try {
     const response = await fetch("/api/ask", {
       method: "POST",
@@ -92,6 +96,7 @@ async function ask(question) {
     const data = await response.json();
     if (!response.ok) throw new Error(data.error || "Something went wrong.");
     render(data);
+    result.scrollIntoView({ behavior: "smooth", block: "nearest" });
   } catch (error) {
     result.replaceChildren(el("div", "status status-error", error.message));
     result.hidden = false;
