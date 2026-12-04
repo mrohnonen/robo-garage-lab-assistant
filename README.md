@@ -4,6 +4,8 @@
 
 Built for the Metropolia AI project coding assignment by Maria Rohnonen.
 
+**Live demo: https://robo-garage-lab-assistant.onrender.com** (a free server, so the first load after a pause is slow while it wakes up)
+
 ![Answer with its source and a safety notice](screenshots/01_answer_with_sources.png)
 
 > The lab documents in `lab_docs/` are **examples I wrote for this demo**. They are not official Metropolia, manufacturer or safety instructions.
