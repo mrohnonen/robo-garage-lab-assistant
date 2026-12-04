@@ -25,6 +25,10 @@ A general chatbot is not a good answer here. It can sound sure and still be wron
 
 These rules come from my doctoral research on how professionals check AI output and decide how far to trust it: people trust AI appropriately when they can see where an answer comes from, how certain it is, and when it doesn't know.
 
+## Design
+
+The look follows Metropolia's public visual guidelines and the pastel style of metropolia.fi: pastel orange, yellow and pink backgrounds with dark text, and Metropolia Orange (#FF5000) as an accent for the menu and the marks. Headlines use Space Grotesk in capitals and body text uses Inter, the free Google fonts that the guidelines name as substitutes for the brand fonts. The font files are in `static/fonts` under the SIL Open Font License. The Metropolia logo is not used: the guidelines allow only the original logo files, and this is not an official Metropolia service.
+
 ## How it works
 
 ```mermaid
@@ -152,6 +156,7 @@ assistant/
   llm.py                optional OpenAI-compatible language model
 lab_docs/               six example lab documents
 templates/, static/     HTML, CSS and JavaScript
+static/fonts/           Inter and Space Grotesk (SIL Open Font License)
 tests/                  pytest tests
 eval/questions.csv      evaluation questions
 evaluate.py             evaluation and threshold scan

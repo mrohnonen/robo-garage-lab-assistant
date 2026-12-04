@@ -9,7 +9,7 @@
 <body>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="{{ url_for('index') }}"><span class="logo" aria-hidden="true">RG</span>Robo Garage Lab Assistant</a>
+      <a class="brand" href="{{ url_for('index') }}"><span class="mark" aria-hidden="true"></span>Robo Garage Lab Assistant</a>
       <nav>
         <a href="{{ url_for('index') }}" {% if request.endpoint == 'index' %}aria-current="page"{% endif %}>Ask</a>
         <a href="{{ url_for('documents_page') }}" {% if request.endpoint == 'documents_page' %}aria-current="page"{% endif %}>Lab documents</a>
@@ -19,6 +19,7 @@
   <div class="demo-banner">
     Demo for a job application. The lab documents are examples written for this app, not official Metropolia or safety instructions.
   </div>
+  {% block hero %}{% endblock %}
   <main class="wrap">
     {% block content %}{% endblock %}
   </main>
